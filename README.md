@@ -2,6 +2,10 @@
 
 # Laravel Go GDPR Records
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-records?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-records/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-records/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-records/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gdpr-records?style=flat-square)](LICENSE.md)
+
 GDPR records of processing activities (Art. 30) for [Laravel for Go](https://go.laravel.com): the controller, its EU representative (Art. 27), the DPO (Art. 37(7)) and each processing activity, joined with the personal data declared on the [laravel-go-gdpr](https://github.com/jeffersongoncalves/laravel-go-gdpr) models it processes. `gdpr:ropa` prints or exports them, and `PrivacyNotice` renders a privacy notice (Arts. 13 and 14) from them in English, German, Spanish or French.
 
 Go port of [jeffersongoncalves/laravel-gdpr-records](https://github.com/jeffersongoncalves/laravel-gdpr-records).
